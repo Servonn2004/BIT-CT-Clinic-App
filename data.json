@@ -1,0 +1,14 @@
+{
+  "students": {
+    "8230053": {
+      "id": "8230053",
+      "name": "Prince Devon Rodela",
+      "email": "princedevonrodela.ctu.edu.ph",
+      "birthdate": "2004-02-16",
+      "password": "2004-02-16",
+      "firstLogin": true,
+      "appointments": [],
+      "picture": ""
+    },
+    
+}
